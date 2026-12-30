@@ -1,0 +1,12 @@
+# Raw public archives and large derived binaries
+*.tar *.gz *.zip *.h5 *.h5ad *.rds *.RData *.rda *.pdf *.png *.tiff *.jpg
+
+# Caches, logs, scratch
+__pycache__/ *.pyc *.pyo *.log *.out omnipathr-log/ .Rproj.user/
+debug_mod.* _deps/
+
+# WorkBuddy internal state
+.workbuddy/
+
+# Keep the manifest and metadata
+!reproducibility/MANIFEST.sha256

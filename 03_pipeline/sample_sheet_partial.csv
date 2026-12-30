@@ -1,0 +1,14 @@
+﻿sample_id,patient_id,group,compartment,timepoint,treatment,response,batch,bpdai,anti_bp180,anti_bp230,eos_count,matrix_dir,n_cells
+BP1_skin,BP1,BP,skin,baseline,untreated,NA,Zenodo_10924853,NA,NA,NA,NA,D:/workbuddyUSB/2026-11-30-22-36-40/BP_scrna_project/02_public_data/unzipped/BP1_skin/BP1_skin,13444
+BP2_skin,BP2,BP,skin,baseline,untreated,NA,Zenodo_10924853,NA,NA,NA,NA,D:/workbuddyUSB/2026-11-30-22-36-40/BP_scrna_project/02_public_data/unzipped/BP2_skin/BP2_skin,6127
+BP4_skin,BP4,BP,skin,baseline,untreated,NA,Zenodo_10924853,NA,NA,NA,NA,D:/workbuddyUSB/2026-11-30-22-36-40/BP_scrna_project/02_public_data/unzipped/BP4_skin,4625
+BP5_skin,BP5,BP,skin,baseline,untreated,NA,Zenodo_10924853,NA,NA,NA,NA,D:/workbuddyUSB/2026-11-30-22-36-40/BP_scrna_project/02_public_data/unzipped/BP5_skin/BP5_skin,6361
+BP7_blister,BP7,BP,blister,baseline,untreated,NA,Zenodo_10924853,NA,NA,NA,NA,D:/workbuddyUSB/2026-11-30-22-36-40/BP_scrna_project/02_public_data/unzipped/BP7_blister/BP7_blister,1655
+BP8_blister,BP8,BP,blister,baseline,untreated,NA,Zenodo_10924853,NA,NA,NA,NA,D:/workbuddyUSB/2026-11-30-22-36-40/BP_scrna_project/02_public_data/unzipped/BP8_blister/BP8_blister,19015
+BP9_blister,BP9,BP,blister,baseline,untreated,NA,Zenodo_10924853,NA,NA,NA,NA,D:/workbuddyUSB/2026-11-30-22-36-40/BP_scrna_project/02_public_data/unzipped/BP9_blister/BP9_blister,1759
+HC10_PBMC,HC10,HC,pbmc,baseline,none,NA,Zenodo_10924853,NA,NA,NA,NA,D:/workbuddyUSB/2026-11-30-22-36-40/BP_scrna_project/02_public_data/unzipped/HC10_PBMC/HC10_PBMC,8070
+HC16_PBMC,HC16,HC,pbmc,baseline,none,NA,Zenodo_10924853,NA,NA,NA,NA,D:/workbuddyUSB/2026-11-30-22-36-40/BP_scrna_project/02_public_data/unzipped/HC16_PBMC/HC16_PBMC,6369
+HC2_skin,HC2,HC,skin,baseline,none,NA,Zenodo_10924853,NA,NA,NA,NA,D:/workbuddyUSB/2026-11-30-22-36-40/BP_scrna_project/02_public_data/unzipped/HC2_skin/HC2_skin,10350
+HC3_skin,HC3,HC,skin,baseline,none,NA,Zenodo_10924853,NA,NA,NA,NA,D:/workbuddyUSB/2026-11-30-22-36-40/BP_scrna_project/02_public_data/unzipped/HC3_skin/HC3_skin,6118
+HC8_skin,HC8,HC,skin,baseline,none,NA,Zenodo_10924853,NA,NA,NA,NA,D:/workbuddyUSB/2026-11-30-22-36-40/BP_scrna_project/02_public_data/unzipped/HC8_skin/HC8_skin,5978
+HC9_PBMC,HC9,HC,pbmc,baseline,none,NA,Zenodo_10924853,NA,NA,NA,NA,D:/workbuddyUSB/2026-11-30-22-36-40/BP_scrna_project/02_public_data/unzipped/HC9_PBMC/HC9_PBMC,13514

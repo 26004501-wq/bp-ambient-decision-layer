@@ -1,0 +1,7 @@
+﻿sample_id,patient_id,group,compartment,timepoint,treatment,response,batch,bpdai,anti_bp180,anti_bp230,eos_count,matrix_dir
+BP01_L,BP01,BP,lesional_skin,baseline,untreated,NA,batch1,42,180,95,0.8,D:/data/BP01_L/filtered_feature_bc_matrix
+BP01_NL,BP01,BP,nonlesional_skin,baseline,untreated,NA,batch1,42,180,95,0.8,D:/data/BP01_NL/filtered_feature_bc_matrix
+BP01_BL,BP01,BP,blister,baseline,untreated,NA,batch1,42,180,95,0.8,D:/data/BP01_BL/filtered_feature_bc_matrix
+BP01_PBMC,BP01,BP,pbmc,baseline,untreated,NA,batch1,42,180,95,0.8,D:/data/BP01_PBMC/filtered_feature_bc_matrix
+HC01_SKIN,HC01,HC,skin,baseline,none,NA,batch1,NA,NA,NA,NA,D:/data/HC01_SKIN/filtered_feature_bc_matrix
+HC01_PBMC,HC01,HC,pbmc,baseline,none,NA,batch1,NA,NA,NA,NA,D:/data/HC01_PBMC/filtered_feature_bc_matrix

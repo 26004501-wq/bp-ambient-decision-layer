@@ -1,0 +1,1 @@
+\\name{compute_ccs}\\alias{compute_ccs}\\title{Corrector Concordance Score}\\usage{compute_ccs(raw_padj, padj_list, alpha = 0.05)}\\description{Fraction of correction arms in which a raw-significant gene remains FDR-significant.}

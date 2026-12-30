@@ -1,0 +1,28 @@
+# CITATION.cff — repository URL filled; author list and Zenodo DOI remain author-side items
+# Author action required before Zenodo deposition: replace the placeholder author(s)
+# below with the real author list and add the "doi" field once Zenodo issues a DOI.
+# See DEPLOYMENT.md. Do NOT leave "[TO BE COMPLETED BY AUTHOR]" in the deposited record.
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file, and cite the accompanying methods manuscript."
+type: software
+title: "correctorCheck and decision-layer audit pipeline for ambient-RNA correction in inflamed skin scRNA-seq"
+abstract: "Analysis scripts and the correctorCheck R package (v0.1.0) implementing the Corrector Concordance Score, decision operating surface, structured claim ledger and reporting-compliance checks for the BP / inflammatory-skin ambient-RNA decision-layer audit."
+authors:
+  - family-names: "[TO BE COMPLETED BY AUTHOR]"
+    given-names: "[TO BE COMPLETED BY AUTHOR]"
+version: 1.0.0
+date-released: "2026-12-30"
+license: CC-BY-4.0
+repository-code: "https://github.com/26004501-wq/bp-ambient-decision-layer"
+keywords:
+  - single-cell RNA-seq
+  - ambient RNA decontamination
+  - bullous pemphigoid
+  - inflammatory skin disease
+  - decision-layer audit
+  - Corrector Concordance Score
+preferred-citation:
+  type: article
+  title: "Ambient RNA correction reshapes single-cell differential-expression conclusions in inflamed skin: a reproducible benchmark quantifying cell-type, sample-size, protocol and corrector dependence"
+  year: 2026
+  doi: "[TO BE COMPLETED BY AUTHOR — manuscript DOI upon acceptance]"

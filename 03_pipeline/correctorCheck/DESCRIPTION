@@ -1,0 +1,17 @@
+Package: correctorCheck
+Type: Package
+Title: Corrector Concordance Score for multi-corrector single-cell DE verdicts
+Version: 0.1.0
+Author: Mobius (AI-assisted) with [author to complete]
+Maintainer: [author to complete] <[email]>
+Description: Quantifies how consistent ambient-RNA-corrector differential-expression
+    verdicts are across multiple correction arms (e.g. DecontX, SoupX). For each gene,
+    the Corrector Concordance Score (CCS) is the fraction of correction arms in which a
+    raw-significant gene remains FDR-significant; genes are classified as robust (CCS = 1),
+    tool-specific (0 < CCS < 1) or erased (CCS = 0). Designed for the inflamed-skin
+    ambient-RNA benchmark workflow.
+License: GPL-3
+Encoding: UTF-8
+Imports: data.table, stats
+Suggests: testthat
+RoxygenNote: 7.3.2

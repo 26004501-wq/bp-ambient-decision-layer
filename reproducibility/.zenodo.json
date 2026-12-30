@@ -1,0 +1,33 @@
+{
+  "_comment": "DEPLOYMENT PLACEHOLDER — replace creators with real author(s) before deposition; add 'doi' and 'related_identifiers' repository URL after Zenodo issues a DOI. See DEPLOYMENT.md.",
+  "title": "correctorCheck and decision-layer audit pipeline for ambient-RNA correction in inflamed skin scRNA-seq",
+  "description": "Analysis scripts (R 4.6.1 / Python 3.13) and the correctorCheck R package (v0.1.0) for the reproducible ambient-RNA decision-layer audit of inflammatory-skin scRNA-seq, including the Corrector Concordance Score, decision operating surface, structured claim ledger, and manuscript/table consistency checks. Accompanies the methods manuscript and field re-analysis; no new human-subject data are included.",
+  "upload_type": "software",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "[TO BE COMPLETED BY AUTHOR], [TO BE COMPLETED BY AUTHOR]"
+    }
+  ],
+  "keywords": [
+    "single-cell RNA-seq",
+    "ambient RNA decontamination",
+    "bullous pemphigoid",
+    "inflammatory skin",
+    "decision-layer audit",
+    "Corrector Concordance Score"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.10924853",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/26004501-wq/bp-ambient-decision-layer",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Reproduction order, environment and checksums are in reproducibility/README.md and MANIFEST.sha256."
+}
